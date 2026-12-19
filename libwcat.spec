@@ -5,7 +5,7 @@
 Summary:	Library for the watchcat software watchdog
 Name:		libwcat
 Version:	1.1
-Release:	4
+Release:	5
 License:	LGPL
 Group:		System/Libraries
 URL:		https://oss.digirati.com.br/watchcatd/
@@ -47,8 +47,8 @@ needed to compile applications that use libwcat.
 %prep
 
 %setup -q -n %{name}-%{version}
-%patch0 -p0
-%patch1 -p0
+%patch 0 -p0
+%patch 1 -p0
 
 %build
 export CFLAGS="%{optflags} -fPIC"
